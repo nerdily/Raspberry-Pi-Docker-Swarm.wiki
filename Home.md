@@ -2,7 +2,7 @@
 I wanted to set up a Docker Swarm to containerize the services I currently run on a single Raspberry Pi 3B+. I have 2 Raspberry Pi 4 (4GB) models configured in a physical stack. Each is connected to ethernet.
 
 ## Preparation
-1. Download Raspbian Lite (Buster) from 
+1. [Download Raspbian Lite](https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-32-bit)
 2. Flash SD cards with Etcher or other utility
 3. Mount card on Mac and do:
 `touch /Volumes/boot/ssh` to enabled SSH upon first boot.
