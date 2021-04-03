@@ -16,4 +16,4 @@ I wanted to set up a Docker Swarm to containerize the services I currently run o
 8. Update each Pi
 9. `sudo apt-get update && sudo apt-get dist-upgrade`
 10. `sudo raspi-config` and set up hostname, localization (time zone, language), and expand file system.
-11 Reboot
+11. Reboot
