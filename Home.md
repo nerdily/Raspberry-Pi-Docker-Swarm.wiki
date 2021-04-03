@@ -13,7 +13,6 @@ I wanted to set up a Docker Swarm to containerize the services I currently run o
 ## OS Setup
 
 7. [Setup certificate-based SSH](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md)
-8. Update each Pi
-9. `sudo apt-get update && sudo apt-get dist-upgrade`
-10. `sudo raspi-config` and set up hostname, localization (time zone, language), and expand file system.
-11. Reboot
+8. Update each Pi with `sudo apt-get update && sudo apt-get dist-upgrade`
+9. Configure pi with `sudo raspi-config` and set up hostname, localization (time zone, language), and expand file system.
+10. Reboot
