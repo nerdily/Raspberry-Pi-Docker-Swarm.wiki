@@ -16,3 +16,22 @@ I wanted to set up a Docker Swarm to containerize the services I currently run o
 8. Update each Pi with `sudo apt-get update && sudo apt-get dist-upgrade`
 9. Configure pi with `sudo raspi-config` and set up hostname, localization (time zone, language), and expand file system.
 10. Reboot
+
+## Install Docker on each Pi
+11. Use the convenience script to install Docker (as of this writing it was the only supported method of getting Docker onto Raspbian. Other distributions support using repos). `curl -fsSL https://get.docker.com -o get-docker.sh`
+12. `sudo sh get-docker.sh`
+13. `sudo usermod -aG docker (username)`
+
+## Start the Docker Swarm. On the Docker Manager:
+14. `docker swarm init`
+
+## Join Docker Workers to the Swarm. On each Worker node:
+15. `swarm join --token (token) (manager):2377` This command should be generated from the Docker Manager
+
+## Docker Status
+16. `docker node ls`
+
+```
+ID                            HOSTNAME         STATUS    AVAILABILITY   MANAGER STATUS   ENGINE VERSION
+jyhbh7ftvquajdyf8goqjrd76 *   dock-master-01   Ready     Active         Leader           20.10.5
+md5jkf5dzilrfeimgj4c1jwsb     dock-worker-01   Ready     Active                          20.10.5
