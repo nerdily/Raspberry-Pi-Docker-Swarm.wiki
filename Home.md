@@ -1,0 +1,19 @@
+# Intro
+I wanted to set up a Docker Swarm to containerize the services I currently run on a single Raspberry Pi 3B+. I have 2 Raspberry Pi 4 (4GB) models configured in a stack. 
+
+## Preparation
+1. Download Raspbian Lite (Buster) from 
+2. Flash SD cards with Etcher or other utility
+3. Mount card on Mac and do:
+`touch /Volumes/boot/ssh` to enabled SSH upon first boot.
+4. In /boot/config.txt add the line `arm_64bit=1`. This will ensure the Raspberry Pi 4 uses a 64-bit kernel.
+5. Boot the Pis. 
+6. Use network controller to find IPs and assign the same IP via DHCP reservation.
+
+## OS Setup
+
+7. [Setup certificate-based SSH](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md)
+8. Update each Pi
+9. `sudo apt-get update && sudo apt-get dist-upgrade`
+10. `sudo raspi-config` and set up hostname, localization (time zone, language), and expand file system.
+11 Reboot
